@@ -1,0 +1,31 @@
+{
+  "name": "Salli Mithura - සල්ලි මිතුරා",
+  "short_name": "Salli Mithura",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8f5",
+  "theme_color": "#087f63",
+  "description": "Offline-first Sri Lankan personal budget planner",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Salli Mithura Quick View",
+      "short_name": "Quick View",
+      "url": "./widget.html",
+      "icons": [
+        {
+          "src": "icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
